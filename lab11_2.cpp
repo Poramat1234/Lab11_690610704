@@ -26,7 +26,7 @@ int findYugiAction(int s){
 	else{
 		// If current score is 6,7,8, Yugi will draw with probability 69% and will stay with probability 31% 
 		// Write conditions here using random number
-		if (rand()%1000001+1 >= 310000) {
+		if (rand()%100+1 > 31) {
 			return 1;
 		} else {
 			return 2;
